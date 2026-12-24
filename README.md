@@ -1,3 +1,19 @@
+<!-- ringkasan -->
+## Ringkasan
+
+Manajemen surat masuk, surat keluar, dan disposisi: cetak agenda, lampiran, galeri file, dan klasifikasi CSV.
+
+**Teknologi**
+
+- PHP native
+- MySQLi
+
+**Metode**
+
+- Multilevel user
+- Upload berkas
+- Backup dan restore database
+
 # Aplikasi sederhana manajemen surat dengan PHP MySQLi
 
 Aplikasi ini untuk mengelola pencatatan surat masuk dan surat keluar (disposisi). Dilengkapi beberapa fitur, antara lain :
@@ -19,3 +35,7 @@ Untuk tampilan terbaik, gunakan browser Google Chrome versi terbaru.
 Create By : Abdulloh habibie | <a href="mailto:abdullohhabibie@gmail.com?Subject=Hello" target="_top">Send Mail</a><br>
 
 
+
+---
+
+**Abie** · [LinkedIn](https://www.linkedin.com/in/abdullohhabibie)
